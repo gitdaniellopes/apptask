@@ -1,4 +1,4 @@
-package com.br.apptask.ui.theme
+package com.br.apptask.presentation.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

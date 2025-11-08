@@ -1,4 +1,4 @@
-package com.br.apptask.ui.theme
+package com.br.apptask.presentation.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
